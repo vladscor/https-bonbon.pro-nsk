@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BonBon Новосибирск — студия маникюра и педикюра | Онлайн-запись</title>
+  <meta name="description" content="Сеть студий маникюра и педикюра BonBon в Новосибирске. Маникюр, педикюр, брови, стрижки и окрашивание. Онлайн-запись, кешбэк до 15%, подарочные сертификаты.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💅</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="BonBon — на главную">
+        <svg class="logo__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M14 30c-4-3-9-9-9-15 0-4 3-7 7-7 3 0 5 1.5 7 4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M34 30c4-3 9-9 9-15 0-4-3-7-7-7-3 0-5 1.5-7 4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M24 40c-6-4.5-10-9-10-14 0-3.5 2.5-6 6-6 1.7 0 3.2.8 4 2 .8-1.2 2.3-2 4-2 3.5 0 6 2.5 6 6 0 5-4 9.5-10 14z" fill="#ce7183"/>
+        </svg>
+        <span class="logo__text">BonBon</span>
+      </a>
+
+      <div class="city" id="citySelect">
+        <button class="city__btn" type="button" aria-haspopup="listbox" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1 1 14 0c0 5.5-7 11-7 11z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.8"/></svg>
+          Новосибирск
+          <svg class="city__caret" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <ul class="city__list" role="listbox">
+          <li><a href="https://bonbon.pro/" target="_blank" rel="noopener">Н.&nbsp;Новгород</a></li>
+          <li><a href="https://bonbon.pro/" target="_blank" rel="noopener">Дзержинск</a></li>
+          <li><a href="https://bonbon.pro/" target="_blank" rel="noopener">Мурманск</a></li>
+          <li><a href="https://bonbon.pro/" target="_blank" rel="noopener">Нижневартовск</a></li>
+          <li class="is-active"><span>Новосибирск</span></li>
+          <li><a href="https://bonbon.pro/" target="_blank" rel="noopener">Адлер</a></li>
+        </ul>
+      </div>
+
+      <nav class="nav" id="nav" aria-label="Главное меню">
+        <a href="#promo">Акции</a>
+        <a href="#services">Услуги и цены</a>
+        <a href="#works">Наши работы</a>
+        <a href="#jobs">Вакансии</a>
+        <a href="#school">Обучение</a>
+        <a href="#blog">Блог</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="header__vk" href="https://vk.com/bonbon_nn" target="_blank" rel="noopener" aria-label="Мы ВКонтакте">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.7 17.9c-5.6 0-8.8-3.8-8.9-10.2h2.8c.1 4.7 2.2 6.7 3.8 7.1V7.7h2.7v4.1c1.6-.2 3.3-2 3.9-4.1h2.6c-.4 2.5-2.2 4.3-3.5 5.1 1.3.6 3.3 2.2 4.1 5.1h-2.9c-.6-1.9-2.1-3.4-4.2-3.6v3.6h-.4z"/></svg>
+        </a>
+        <a class="btn btn--primary header__cta" href="https://n23578.yclients.com" target="_blank" rel="noopener">Записаться онлайн</a>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- МОБИЛЬНОЕ МЕНЮ -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav" aria-label="Мобильное меню">
+      <a href="#promo">Акции</a>
+      <a href="#services">Услуги и цены</a>
+      <a href="#works">Наши работы</a>
+      <a href="#jobs">Вакансии</a>
+      <a href="#school">Обучение</a>
+      <a href="#blog">Блог</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="btn btn--primary" href="https://n23578.yclients.com" target="_blank" rel="noopener">Записаться онлайн</a>
+  </div>
+
+  <main id="top">
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero">
+      <div class="hero__bg" style="background-image:url('https://static.tildacdn.com/tild3039-3138-4132-b065-353435373463/FON_PC.png')" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <p class="hero__kicker">Сеть студий маникюра · Новосибирск</p>
+          <h1 class="hero__title">Делаем отличный<br>маникюр <span class="amp">&amp;</span> педикюр<br><em>по поводу и без</em></h1>
+          <p class="hero__subtitle">Стерильно, бережно и вовремя. Выбирайте удобное время и мастера&nbsp;— остальное мы берём на себя.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="https://n23578.yclients.com" target="_blank" rel="noopener">Записаться онлайн</a>
+            <a class="btn btn--ghost btn--lg" href="#services">Смотреть цены</a>
+          </div>
+          <ul class="hero__stats">
+            <li><b data-count="2016">2016</b><span>работаем с этого года</span></li>
+            <li><b data-count="6">6</b><span>городов присутствия</span></li>
+            <li><b data-count="15">15%</b><span>кешбэк с каждого визита</span></li>
+          </ul>
+        </div>
+        <div class="hero__photo reveal" data-delay="150">
+          <img src="https://static.tildacdn.com/tild3261-3134-4465-a336-616535613532/devushki.png" alt="Довольные клиентки студии BonBon" loading="eager" width="500" height="520">
+          <div class="hero__badge">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7.5-5-9.5-9.5C1 8 3 5 6.5 5c2 0 3.5 1 4.5 2.5C12 6 13.5 5 15.5 5 19 5 21 8 21.5 11.5 19.5 16 12 21 12 21z" fill="#ce7183"/></svg>
+            <span>Более 100 оттенков<br>гель-лаков в палитре</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,64 C240,96 480,0 720,16 C960,32 1200,96 1440,48 L1440,90 L0,90 Z" fill="#ffffff"/></svg>
+      </div>
+    </section>
+
+    <!-- АКЦИИ -->
+    <section class="section promo" id="promo">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Акции и предложения</h2>
+          <p class="section__descr">Любим радовать: скидки, кешбэк и абонементы для тех, кто с нами.</p>
+        </div>
+
+        <div class="slider reveal" id="promoSlider">
+          <div class="slider__viewport">
+            <div class="slider__track">
+
+              <article class="promo-card">
+                <div class="promo-card__img"><img src="https://static.tildacdn.com/tild3061-3531-4263-b738-343864636133/_35.jpg" alt="Кешбэк до 15% в студиях BonBon" loading="lazy"></div>
+                <div class="promo-card__body">
+                  <h3>Кешбэк до 15%</h3>
+                  <p>С каждого визита возвращаем до 15% на ваш бонусный счёт. Накопленным можно оплатить до 50% услуги или косметики.</p>
+                  <a class="btn btn--small btn--primary" href="https://n23578.yclients.com" target="_blank" rel="noopener">Хочу кешбэк</a>
+                </div>
+              </article>
+
+              <article class="promo-card">
+                <div class="promo-card__img"><img src="https://static.tildacdn.com/tild3431-3035-4237-b962-613765623765/_37.jpg" alt="Абонемент на 10 посещений со скидкой 15%" loading="lazy"></div>
+                <div class="promo-card__body">
+                  <h3>Делай больше — плати меньше</h3>
+                  <p>Абонемент на 10 визитов «маникюр + гель-лак» уровня «мастер» со скидкой 15%: 13&nbsp;600&nbsp;₽ вместо 16&nbsp;000&nbsp;₽.</p>
+                  <a class="btn btn--small btn--primary" href="https://n23578.yclients.com" target="_blank" rel="noopener">Купить абонемент</a>
+                </div>
+              </article>
+
+              <article class="promo-card">
+                <div class="promo-card__img"><img src="https://static.tildacdn.com/tild6234-3130-4666-a266-353236343937/POST_18.jpg" alt="Укрепление IBX со скидкой 50%" loading="lazy"></div>
+                <div class="promo-card__body">
+                  <h3>Укрепление IBX −50%</h3>
+                  <p>Восстанавливающая система для тонких и ломких ногтей. Действует в комплексе «маникюр + IBX + гель-лак».</p>
+                  <a class="btn btn--small btn--primary" href="https://n23578.yclients.com" target="_blank" rel="noopener">Записаться</a>
+                </div>
+              </article>
+
+              <article class="promo-card">
+                <div class="promo-card__img"><img src="https://static.tildacdn.com/tild3538-6563-4839-b133-366137346564/_57.jpg" alt="Подарочные сертификаты BonBon от 1500 рублей" loading="lazy"></div>
+                <div class="promo-card__body">
+                  <h3>Подарочный сертификат</h3>
+                  <p>Эмоции вместо вещей: электронный сертификат от 1&nbsp;500&nbsp;₽ — идеальный подарок без долгих раздумий.</p>
+                  <a class="btn btn--small btn--primary" href="#gift">Подарить</a>
+                </div>
+              </article>
+
+              <article class="promo-card">
+                <div class="promo-card__img"><img src="https://static.tildacdn.com/tild6332-6163-4833-b435-633963663162/POST_22.jpg" alt="Martini Day в BonBon" loading="lazy"></div>
+                <div class="promo-card__body">
+                  <h3>Martini Day</h3>
+                  <p>Праздничные дни в студии: угощаем гостей и создаём настроение. Следите за датами в нашей группе ВКонтакте.</p>
+                  <a class="btn btn--small btn--primary" href="https://vk.com/bonbon_nn" target="_blank" rel="noopener">Подробнее в VK</a>
+                </div>
+              </article>
+
+              <article class="promo-card">
+                <div class="promo-card__img"><img src="https://static.tildacdn.com/tild3335-6130-4662-a339-623439616136/POST_26.jpg" alt="Скидка студентам 25%" loading="lazy"></div>
+                <div class="promo-card__body">
+                  <h3>Студентам −25%</h3>
+                  <p>Покажите студенческий при записи на «маникюр + гель-лак» и получите скидку 25% на услугу.</p>
+                  <a class="btn btn--small btn--primary" href="https://n23578.yclients.com" target="_blank" rel="noopener">Записаться</a>
+                </div>
+              </article>
+
+            </div>
+          </div>
+          <div class="slider__controls">
+            <button class="slider__arrow slider__arrow--prev" type="button" aria-label="Предыдущий слайд">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="slider__dots" role="tablist"></div>
+            <button class="slider__arrow slider__arrow--next" type="button" aria-label="Следующий слайд">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- УСЛУГИ И ЦЕНЫ -->
+    <section class="section section--tint services" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Услуги и цены</h2>
+          <p class="section__descr">Стоимость зависит от уровня мастера — выбирайте комфортный вариант.</p>
+        </div>
+
+        <div class="tiers reveal" aria-label="Уровни мастеров">
+          <span class="tier"><i>1</i> Новичок</span>
+          <span class="tier"><i>2</i> Мастер</span>
+          <span class="tier"><i>3</i> Топ-мастер</span>
+          <span class="tier"><i>4</i> Эксперт</span>
+        </div>
+
+        <div class="tabs reveal" id="serviceTabs">
+          <div class="tabs__nav" role="tablist" aria-label="Категории услуг">
+            <button class="tabs__btn is-active" role="tab" aria-selected="true" data-tab="nails">Маникюр &amp; Педикюр</button>
+            <button class="tabs__btn" role="tab" aria-selected="false" data-tab="brows">Брови</button>
+            <button class="tabs__btn" role="tab" aria-selected="false" data-tab="hair">Стрижки / Окрашивания / Уход</button>
+          </div>
+
+          <div class="tabs__panel is-active" data-panel="nails" role="tabpanel">
+            <table class="price">
+              <thead><tr><th>Услуга</th><th>Новичок</th><th>Мастер</th><th>Топ</th><th>Эксперт</th></tr></thead>
+              <tbody>
+                <tr><td>Маникюр</td><td>700&nbsp;₽</td><td>1&nbsp;400&nbsp;₽</td><td>1&nbsp;600&nbsp;₽</td><td>1&nbsp;800&nbsp;₽</td></tr>
+                <tr><td>Снятие + маникюр + покрытие гель-лак</td><td>1&nbsp;200&nbsp;₽</td><td>2&nbsp;300&nbsp;₽</td><td>2&nbsp;600&nbsp;₽</td><td>2&nbsp;950&nbsp;₽</td></tr>
+                <tr><td>Педикюр</td><td>—</td><td>2&nbsp;200&nbsp;₽</td><td>2&nbsp;400&nbsp;₽</td><td>2&nbsp;600&nbsp;₽</td></tr>
+                <tr><td>Снятие + педикюр + покрытие гель-лак</td><td>—</td><td>3&nbsp;000&nbsp;₽</td><td>3&nbsp;300&nbsp;₽</td><td>3&nbsp;600&nbsp;₽</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="tabs__panel" data-panel="brows" role="tabpanel" hidden>
+            <table class="price price--2col">
+              <thead><tr><th>Услуга</th><th>Мастер</th><th>Топ-мастер</th></tr></thead>
+              <tbody>
+                <tr><td>Моделирование бровей с окрашиванием</td><td>1&nbsp;500&nbsp;₽</td><td>1&nbsp;700&nbsp;₽</td></tr>
+                <tr><td>Долговременная укладка бровей</td><td>2&nbsp;500&nbsp;₽</td><td>2&nbsp;600&nbsp;₽</td></tr>
+                <tr><td>Коррекция бровей</td><td>800&nbsp;₽</td><td>950&nbsp;₽</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="tabs__panel" data-panel="hair" role="tabpanel" hidden>
+            <table class="price price--2col">
+              <thead><tr><th>Услуга</th><th>Мастер</th><th>Топ-мастер</th></tr></thead>
+              <tbody>
+                <tr><td>Женская стрижка</td><td>от 2&nbsp;000&nbsp;₽</td><td>от 2&nbsp;500&nbsp;₽</td></tr>
+                <tr><td>Мужская стрижка</td><td>от 1&nbsp;800&nbsp;₽</td><td>от 2&nbsp;300&nbsp;₽</td></tr>
+                <tr><td>Окрашивание в один тон</td><td>от 6&nbsp;000&nbsp;₽</td><td>от 6&nbsp;500&nbsp;₽</td></tr>
+                <tr><td>Сложное окрашивание</td><td>от 9&nbsp;500&nbsp;₽</td><td>от 10&nbsp;500&nbsp;₽</td></tr>
+                <tr><td>Уход для волос Davines / L’Oreal</td><td colspan="2">от 2&nbsp;500&nbsp;₽</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="services__cta reveal">
+          <p>Не нашли нужную услугу? Полный прайс — в форме онлайн-записи.</p>
+          <a class="btn btn--primary btn--lg" href="https://n23578.yclients.com" target="_blank" rel="noopener">Выбрать услугу и время</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- НАШИ РАБОТЫ -->
+    <section class="section works" id="works">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Наши работы</h2>
+          <p class="section__descr">Аккуратные формы, стойкое покрытие и дизайны на любой характер.</p>
+        </div>
+      </div>
+      <div class="marquee reveal" data-speed="0.5">
+        <div class="marquee__track">
+          <img src="https://static.tildacdn.com/tild3565-6265-4633-a264-323364666236/image_866.jpg" alt="Молочный маникюр с абстрактными линиями" loading="lazy">
+          <img src="https://static.tildacdn.com/tild3832-3562-4164-b637-306230656135/image_878.jpg" alt="Классический френч на квадратной форме" loading="lazy">
+          <img src="https://static.tildacdn.com/tild6265-6365-4539-b039-623165346266/image_865.jpg" alt="Жемчужная втирка на миндальной форме" loading="lazy">
+          <img src="https://static.tildacdn.com/tild6638-3034-4039-b162-376334616162/UpEfN4QXHqnnYp2buk_5.jpg" alt="Наращивание с глиттерным дизайном на форме стилет" loading="lazy">
+          <img src="https://static.tildacdn.com/tild6636-3934-4534-a363-663938663163/TAXcsUr09RBe3pZvl-gz.jpg" alt="Белое мерцающее покрытие на длинной форме" loading="lazy">
+          <img src="https://static.tildacdn.com/tild6565-3461-4162-a331-383937323264/YxTFJDwIBJ69JeQYZSbh.jpg" alt="Нежно-голубой маникюр на миндальной форме" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ВАКАНСИИ -->
+    <section class="section section--dark jobs" id="jobs">
+      <div class="container">
+        <div class="jobs__grid">
+          <div class="jobs__intro reveal">
+            <p class="section__kicker">Вакансии</p>
+            <h2 class="section__title section__title--light">Ищем мастеров маникюра, бровистов и&nbsp;администраторов</h2>
+            <p class="jobs__lead">Мы — BonBon: открытая и динамично растущая федеральная сеть студий маникюра. Приходите развиваться вместе с нами.</p>
+            <a class="btn btn--light btn--lg" href="https://vk.com/bonbon_nn" target="_blank" rel="noopener">Хочу в команду</a>
+            <img class="jobs__photo" src="https://static.tildacdn.com/tild3362-3066-4133-b532-646335666430/master_2.png" alt="Мастер BonBon за работой с клиенткой" loading="lazy">
+          </div>
+          <ul class="benefits">
+            <li class="benefit reveal">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M7 8c0-2 2.2-3 5-3s5 1 5 3-2 3-5 3-5 1-5 3 2.2 3 5 3 5-1 5-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <h3>Высокая зарплата + премии</h3>
+              <p>От 40% с услуги, для мастеров-новичков — 60%. Прозрачная система оплаты.</p>
+            </li>
+            <li class="benefit reveal" data-delay="60">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 19h16M6 19V9l6-4 6 4v10M10 19v-4h4v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <h3>BonBon School</h3>
+              <p>Собственный учебный центр: повышение квалификации за счёт компании и −50% на курсы сотрудникам.</p>
+            </li>
+            <li class="benefit reveal" data-delay="120">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20h16M6 20V6a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v14M10 8h4M10 12h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <h3>Комфортные рабочие места</h3>
+              <p>Светлые, яркие и полностью оборудованные студии сети.</p>
+            </li>
+            <li class="benefit reveal" data-delay="180">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12a8 8 0 1 1-8-8M20 4l-8 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <h3>Материалы — бесплатно</h3>
+              <p>Все расходники и оборудование предоставляет студия.</p>
+            </li>
+            <li class="benefit reveal" data-delay="240">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20l6-6M14 4l6 6M8 8l8 8M18 14l2 6-6-2M6 10 4 4l6 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <h3>Карьерный рост</h3>
+              <p>До топ-мастера или старшего администратора — растите внутри сети.</p>
+            </li>
+            <li class="benefit reveal" data-delay="300">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 21h8M12 17v4M17 5H7v4a5 5 0 0 0 10 0V5zM17 6h3a3 3 0 0 1-3 4M7 6H4a3 3 0 0 0 3 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <h3>Конкурсы для сотрудников</h3>
+              <p>Ежемесячные конкурсы с призами и признанием лучших.</p>
+            </li>
+            <li class="benefit reveal" data-delay="360">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7.5-5-9.5-9.5C1 8 3 5 6.5 5c2 0 3.5 1 4.5 2.5C12 6 13.5 5 15.5 5 19 5 21 8 21.5 11.5 19.5 16 12 21 12 21z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <h3>Яркие корпоративы</h3>
+              <p>Дважды в год — праздники сети и церемонии награждения.</p>
+            </li>
+            <li class="benefit reveal" data-delay="420">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8" r="3.2" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5M16 4.6a3.2 3.2 0 0 1 0 6.8M21.5 20c-.5-2.1-1.8-3.6-3.5-4.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <h3>Дружная команда</h3>
+              <p>Скидки сотрудникам, поддержка коллег и наставников с первого дня.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ШКОЛА -->
+    <section class="section split" id="school">
+      <div class="container split__inner">
+        <figure class="split__media reveal">
+          <img src="https://static.tildacdn.com/tild3137-3265-4239-a665-363231323533/POST_28.jpg" alt="Занятие в учебном центре BonBon School" loading="lazy">
+        </figure>
+        <div class="split__content reveal" data-delay="120">
+          <p class="section__kicker">BonBon School</p>
+          <h2 class="section__title">Собственный учебный центр</h2>
+          <p>Обучаем маникюру и педикюру с нуля и до уверенного мастера: практика на моделях, современные техники и работа с профессиональными материалами.</p>
+          <ul class="checklist">
+            <li>Курсы для новичков и действующих мастеров</li>
+            <li>Диплом об окончании и портфолио первых работ</li>
+            <li>Лучших выпускников приглашаем в команду студий</li>
+          </ul>
+          <a class="btn btn--primary" href="https://vk.com/bonbon_nn" target="_blank" rel="noopener">Узнать о курсах</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- СЕРТИФИКАТЫ -->
+    <section class="section section--rose split split--reverse" id="gift">
+      <div class="container split__inner">
+        <figure class="split__media reveal">
+          <img src="https://static.tildacdn.com/tild3538-6563-4839-b133-366137346564/_57.jpg" alt="Подарочный сертификат BonBon" loading="lazy">
+        </figure>
+        <div class="split__content reveal" data-delay="120">
+          <p class="section__kicker">Подарочные сертификаты</p>
+          <h2 class="section__title">Подарите эмоции, а&nbsp;не&nbsp;просто вещь</h2>
+          <p>Электронный сертификат BonBon — готовый подарок за пару минут: выберите номинал от 1&nbsp;500&nbsp;₽, а получатель сам решит, на что его потратить.</p>
+          <ul class="checklist">
+            <li>Действует на все услуги студии</li>
+            <li>Красивое оформление — не стыдно подарить</li>
+            <li>Оформление онлайн, без визита в студию</li>
+          </ul>
+          <a class="btn btn--primary" href="https://n23578.yclients.com" target="_blank" rel="noopener">Купить сертификат</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- СТУДИЯ -->
+    <section class="studio">
+      <div class="studio__bg" style="background-image:url('https://static.tildacdn.com/tild3039-3962-4236-b137-373635346339/studiyafon_1.png')" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <h2 class="section__title">В студии продумано всё</h2>
+          <p class="section__descr">Чтобы час у нас был маленьким отпуском.</p>
+        </div>
+        <ul class="studio__features">
+          <li class="reveal"><b>Стерильность</b><span>Инструменты проходят полный цикл обработки, одноразовые расходники — при вас.</span></li>
+          <li class="reveal" data-delay="80"><b>Комфорт</b><span>Удобные кресла, приятная музыка, кофе и внимание к деталям.</span></li>
+          <li class="reveal" data-delay="160"><b>Пунктуальность</b><span>Начинаем вовремя и бережём ваше время — запись без ожиданий.</span></li>
+          <li class="reveal" data-delay="240"><b>Гарантия</b><span>Если что-то пойдёт не так с покрытием — бесплатно исправим.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ПРИЛОЖЕНИЕ -->
+    <section class="section app" id="app">
+      <div class="container app__inner">
+        <div class="app__content reveal">
+          <p class="section__kicker">Мобильное приложение</p>
+          <h2 class="section__title">BonBon всегда под рукой</h2>
+          <p>Свободные окошки любимого мастера, запись в два касания, история визитов и накопленный кешбэк — всё в одном приложении.</p>
+          <div class="app__badges">
+            <a class="store-badge" href="https://apps.apple.com/ru/app/bonbon/id1281459205" target="_blank" rel="noopener" aria-label="Скачать в App Store">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.9c0-2.4 2-3.6 2-3.6s-1.1-1.7-3-1.8c-1.3-.1-2.5.8-3.1.8-.7 0-1.7-.8-2.9-.8-2 0-4 1.7-4 5 0 3.4 2.5 7 4.4 7 .9 0 1.6-.7 2.8-.7 1.1 0 1.7.7 2.8.7 1.9 0 3.8-3.4 3.8-3.4s-2.8-1-2.8-3.2zM13.9 5.6c.9-1 .8-2.6.8-2.6s-1.5.1-2.5 1.2c-.9 1-.8 2.5-.8 2.5s1.6.1 2.5-1.1z"/></svg>
+              <span><small>Загрузите в</small>App Store</span>
+            </a>
+            <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.yclients.widget.s41267" target="_blank" rel="noopener" aria-label="Скачать в Google Play">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3.5v17c0 .4.4.7.8.5l9.6-8.5L4.8 3c-.4-.2-.8.1-.8.5zM15.6 13.6l2.6 2.3 2.3-1.3c.6-.4.6-1 0-1.3l-2.3-1.3-2.6 2.3-1.1-1 1.1 1.3zM6.7 21.4l9.5-5.4-2.1-1.9zM6.7 2.6l7.4 7.3 2.1-1.9z"/></svg>
+              <span><small>Доступно в</small>Google Play</span>
+            </a>
+          </div>
+        </div>
+        <figure class="app__media reveal" data-delay="120">
+          <img src="https://static.tildacdn.com/tild3164-3634-4563-a536-343537663230/app.png" alt="Клиентка записывается в BonBon через мобильное приложение" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- БЛОГ -->
+    <section class="section section--tint blog" id="blog">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 class="section__title">Блог BonBon о beauty-трендах</h2>
+          <p class="section__descr">Рассказываем, что носят на ногтях и как ухаживать за руками.</p>
+        </div>
+        <div class="blog__grid">
+          <a class="blog-card reveal" href="https://bonbon.pro/nsk" target="_blank" rel="noopener">
+            <img src="https://static.tildacdn.com/tild3030-3936-4162-b539-373432373136/photo.jpg" alt="Модный маникюр 2026" loading="lazy">
+            <div class="blog-card__body"><h3>Какой маникюр будет в моде в 2026?</h3><span>Читать →</span></div>
+          </a>
+          <a class="blog-card reveal" data-delay="80" href="https://bonbon.pro/nsk" target="_blank" rel="noopener">
+            <img src="https://static.tildacdn.com/tild6532-3833-4338-b833-633934336232/image.png" alt="Покрытие гель-лаком Luxio" loading="lazy">
+            <div class="blog-card__body"><h3>Гель-лак Luxio: за что мы его любим</h3><span>Читать →</span></div>
+          </a>
+          <a class="blog-card reveal" data-delay="160" href="https://bonbon.pro/nsk" target="_blank" rel="noopener">
+            <img src="https://static.tildacdn.com/tild3633-3839-4137-b531-356638636637/image.png" alt="Японский маникюр" loading="lazy">
+            <div class="blog-card__body"><h3>Японский маникюр: блеск без покрытия</h3><span>Читать →</span></div>
+          </a>
+          <a class="blog-card reveal" data-delay="240" href="https://bonbon.pro/nsk" target="_blank" rel="noopener">
+            <img src="https://static.tildacdn.com/tild3138-3365-4263-b837-646539396465/32423.jpg" alt="Smart педикюр" loading="lazy">
+            <div class="blog-card__body"><h3>Smart педикюр: гладкие пяточки надолго</h3><span>Читать →</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ФРАНШИЗА -->
+    <section class="franchise">
+      <div class="container franchise__inner reveal">
+        <div>
+          <h2 class="section__title section__title--light">Франшиза BonBon</h2>
+          <p>Откройте студию любимого бренда в своём городе — поможем с запуском, обучением команды и маркетингом.</p>
+        </div>
+        <a class="btn btn--light btn--lg" href="https://bonbon.pro/" target="_blank" rel="noopener">Стать партнёром</a>
+      </div>
+    </section>
+
+    <!-- ЗАПИСЬ -->
+    <section class="cta" id="booking">
+      <div class="container cta__inner reveal">
+        <h2>Готовы к идеальному маникюру?</h2>
+        <p>Выберите мастера, услугу и удобное время — запись занимает меньше минуты.</p>
+        <a class="btn btn--primary btn--lg" href="https://n23578.yclients.com" target="_blank" rel="noopener">Записаться онлайн</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col footer__col--brand">
+          <a href="#top" class="logo logo--light" aria-label="BonBon">
+            <svg class="logo__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M14 30c-4-3-9-9-9-15 0-4 3-7 7-7 3 0 5 1.5 7 4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M34 30c4-3 9-9 9-15 0-4-3-7-7-7-3 0-5 1.5-7 4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M24 40c-6-4.5-10-9-10-14 0-3.5 2.5-6 6-6 1.7 0 3.2.8 4 2 .8-1.2 2.3-2 4-2 3.5 0 6 2.5 6 6 0 5-4 9.5-10 14z" fill="#ce7183"/>
+            </svg>
+            <span class="logo__text">BonBon</span>
+          </a>
+          <p>Сеть студий маникюра и педикюра. Работаем с 2016 года.</p>
+          <a class="footer__vk" href="https://vk.com/bonbon_nn" target="_blank" rel="noopener" aria-label="ВКонтакте">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.7 17.9c-5.6 0-8.8-3.8-8.9-10.2h2.8c.1 4.7 2.2 6.7 3.8 7.1V7.7h2.7v4.1c1.6-.2 3.3-2 3.9-4.1h2.6c-.4 2.5-2.2 4.3-3.5 5.1 1.3.6 3.3 2.2 4.1 5.1h-2.9c-.6-1.9-2.1-3.4-4.2-3.6v3.6h-.4z"/></svg>
+          </a>
+        </div>
+        <nav class="footer__col" aria-label="Услуги">
+          <h4>Услуги</h4>
+          <a href="#services">Маникюр</a>
+          <a href="#services">Педикюр</a>
+          <a href="#services">Покрытия и дизайны</a>
+          <a href="#services">Наращивание ногтей</a>
+          <a href="#services">Оформление бровей</a>
+          <a href="#services">Стрижки и окрашивания</a>
+        </nav>
+        <nav class="footer__col" aria-label="Компания">
+          <h4>Компания</h4>
+          <a href="#promo">Акции</a>
+          <a href="#jobs">Вакансии</a>
+          <a href="#school">Обучение</a>
+          <a href="#gift">Сертификаты</a>
+          <a href="#blog">Блог</a>
+        </nav>
+        <div class="footer__col">
+          <h4>Запись</h4>
+          <p>Онлайн-запись работает круглосуточно:</p>
+          <a class="btn btn--primary btn--small" href="https://n23578.yclients.com" target="_blank" rel="noopener">Записаться</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>ООО «Бонбон менеджмент» · ИНН 5260400835</p>
+        <p>Продолжая пользоваться сайтом, вы соглашаетесь с политикой обработки персональных данных.</p>
+        <p class="footer__note">Учебный проект: демонстрационная копия лендинга bonbon.pro/nsk. Фотографии и товарные знаки принадлежат сети студий BonBon.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- COOKIE -->
+  <div class="cookiebar" id="cookiebar" role="status" hidden>
+    <p>Мы используем cookie, чтобы сайт был удобнее. Оставаясь здесь, вы соглашаетесь с их использованием.</p>
+    <button class="btn btn--small btn--primary" id="cookieAccept" type="button">Хорошо</button>
+  </div>
+
+  <!-- НАВЕРХ -->
+  <button class="totop" id="toTop" type="button" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
